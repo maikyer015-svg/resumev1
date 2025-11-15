@@ -1,0 +1,375 @@
+/* Tipografía */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  background-color: #0a0a0a;
+  color: #f2f2f2;
+}
+
+/* Quitar estilos de listas */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Acentos de color */
+:root {
+  --negro: #0a0a0a;
+  --gris: #1c1c1c;
+  --amarillo: #ffd000;
+  --violeta: #6a0dad;
+}
+
+/* boton para subir arriba del todo*/
+.btn-arriba {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    background: #ffd000;
+    color: #000;
+    font-size: 1.8rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transition: transform 0.25s ease, background 0.25s ease;
+    z-index: 9999;
+}
+
+.btn-arriba:hover {
+    transform: scale(1.1);
+    background: #ffea55;
+}
+
+/* Botón invisible al iniciar */
+.btn-arriba.oculto {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+
+/* ------------------------------
+   HEADER
+------------------------------ */
+header {
+  padding: 20px;
+  background: var(--gris);
+  border-bottom: 2px solid var(--amarillo);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: var(--amarillo);
+}
+
+header p {
+  margin-top: 5px;
+  color: #dcdcdc;
+}
+.header-fixed {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(10px);
+    background: rgba(10, 10, 10, 0.7);
+    padding: 15px;
+    z-index: 1000;
+}
+
+.header-fixed h1 {
+    margin: 0 0 10px 0;
+}
+
+/* Buscador */
+#buscador {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 12px;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+}
+
+.filtros button {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: #ffd000;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    padding: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, height 0.3s ease;
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Expansión al hacer clic */
+.card.expandida {
+    transform: scale(1.03);
+    background: #242424;
+}
+
+/* Ocultar detalles por defecto */
+.card .detalle {
+    display: none;
+    margin-top: 10px;
+}
+
+/* Fade-in en carga */
+.fade {
+    opacity: 0;
+    animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+/* Contenedor del selector */
+.selector-tema {
+  position: relative;
+  margin: 15px;
+}
+
+/* Contenedor */
+.selector-tema {
+  position: relative;
+  margin: 20px;
+}
+
+/* Botón */
+#btnTema {
+  background: #ffd000;
+  border: none;
+  padding: 12px 18px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s ease, background 0.3s;
+}
+
+#btnTema:hover {
+  transform: scale(1.05);
+  background: #ffea55;
+}
+
+/* Menú */
+.menu-temas {
+  display: none;
+  position: absolute;
+  top: 55px;
+  left: 0;
+  width: 210px;
+  background: #101010;
+  border: 1px solid #333;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  animation: fadeIn 0.25s ease;
+  z-index: 1000;
+}
+
+/* Animación de aparición */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Opciones */
+.menu-temas div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  cursor: pointer;
+  color: #fff;
+  border-bottom: 1px solid #222;
+  transition: background 0.25s, padding-left 0.25s;
+}
+
+/* Iconos */
+.menu-temas div .icon {
+  font-size: 1.1rem;
+}
+
+/* Hover animado */
+.menu-temas div:hover {
+  background: #242424;
+  padding-left: 18px;
+}
+
+.menu-temas div:last-child {
+  border-bottom: none;
+}
+
+
+/* Menú oculto por defecto */
+.menu-temas {
+  display: none;
+  position: absolute;
+  top: 45px;
+  left: 0;
+  background: #1c1c1c;
+  border: 1px solid #444;
+  border-radius: 8px;
+  width: 160px;
+  z-index: 1000;
+}
+
+/* Opciones del menú */
+.menu-temas div {
+  padding: 10px;
+  cursor: pointer;
+  color: white;
+  border-bottom: 1px solid #333;
+}
+
+.menu-temas div:hover {
+  background: #333;
+}
+
+/* Último sin borde */
+.menu-temas div:last-child {
+  border-bottom: none;
+}
+
+
+/* ------------------------------
+   NAV
+------------------------------ */
+nav {
+  background: var(--negro);
+  padding: 12px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-between;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--amarillo);
+}
+
+/* ------------------------------
+   SECCIONES
+------------------------------ */
+section {
+  padding: 20px;
+}
+
+section article {
+  background: var(--gris);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+section article:hover {
+  transform: translateY(-5px);
+}
+
+section img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+section h2 {
+  color: var(--amarillo);
+  margin-bottom: 15px;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--gris);
+  border-top: 2px solid var(--violeta);
+  color: #c9c9c9;
+}
+
+/* ------------------------------
+   RESPONSIVE – MÓVIL
+------------------------------ */
+
+@media (min-width: 600px) {
+  section {
+    padding: 30px;
+  }
+
+  .galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+  }
+}
+@media (min-width: 900px) {
+
+    #bloqueoPC {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: #0a0a0a;
+        color: #ffd000;
+        text-align: center;
+        padding: 20px;
+        z-index: 999999;
+    }
+
+    
+    body > *:not(#bloqueoPC) {
+        display: none !important;
+    }
+}
+@media (max-width: 899px) {
+    #bloqueoPC {
+        display: none !important;
+    }
+}
+

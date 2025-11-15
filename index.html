@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cultura Urbana 360</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<!--Boton para ir al inicio de la pagina-->
+<button id="btnArriba" class="btn-arriba">⬆</button>
+<body>
+    <!-- HEADER-->
+    <header>
+        <h1>Cultura Urbana 360</h1>
+        <p>Arte callejero, música alternativa y movimiento urbano.</p>
+    <!-- Selector de temas -->
+    <div class="selector-tema">
+        <button id="btnTema">🎨 Tema</button>
+
+        <div id="menuTemas" class="menu-temas">
+            <div data-color="#0a0a0a"><span class="icon">⬛</span> Negro Urbano</div>
+            <div data-color="#1b0033"><span class="icon">🟣</span> Violeta Oscuro</div>
+            <div data-color="#ffd000"><span class="icon">🟡</span> Amarillo Señalización</div>
+            <div data-color="#222222"><span class="icon">⚫</span> Gris Asfalto</div>
+            <div data-color="#00eaff"><span class="icon">🔵</span> Azul Neón</div>
+            <div data-color="#ff007f"><span class="icon">💖</span> Magenta Vibrante</div>
+            <div data-color="#39ff14"><span class="icon">💚</span> Verde Graffiti</div>
+        </div>
+    </div>
+
+    </header>
+
+    <!-- NAV: Navegación principal -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="artistas.html">Artistas</a></li>
+            <li><a href="tendencias.html">Tendencias</a></li>
+            <li><a href="eventos.html">Eventos</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN: Contenido central del sitio -->
+    <main>
+
+        <!-- SECCIÓN DE ARTISTAS -->
+        <section>
+            <h2>Artistas Destacados</h2>
+
+            <!-- ARTICLE: Cada artista individual -->
+            <article class="card fade">
+                <img src="img/descargar.jfif" alt="Artista urbano 1">
+                <h3>Neón Street</h3>
+                <p>Murales vibrantes y estilos experimentales.</p>
+            </article>
+
+            <article class="card fade">
+                <img src="img/11.jpg" alt="Artista urbano 2">
+                <h3>Ritmo Sombra</h3>
+                <p>Fusión entre fotografía callejera y luces nocturnas.</p>
+            </article>
+        </section>
+
+        <!-- SECCIÓN DE TENDENCIAS / EVENTOS -->
+        <section>
+            <h2>Tendencias Urbanas</h2>
+
+            <article>
+                <h4>Batallas de freestyle 2025</h4>
+                <p>La escena crece con nuevas voces jóvenes.</p>
+            </article>
+
+            <article>
+                <h4>Murales digitales inmersivos</h4>
+                <p>Artistas combinan proyecciones visuales con grafiti tradicional.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Cierre y derechos -->
+    <footer>
+        <p>&copy; 2025 Cultura Urbana 360 — Plataforma ficticia para fines académicos.</p>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+<div id="bloqueoPC">
+    <h2>🚫 Vista no disponible</h2>
+    <p>Por favor, abre esta página desde tu móvil<br>o activa el modo móvil en inspeccionar (F12).</p>
+</div>
+</html>
